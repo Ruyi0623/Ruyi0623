@@ -9,12 +9,6 @@
   </p>
 </div>
 
----
-
-![Metrics](github-metrics.svg)
-
----
-
 ### Featured Projects
 
 | Project | Description | Links |
