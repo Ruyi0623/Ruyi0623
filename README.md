@@ -16,8 +16,7 @@ $ whoami
 Ruyi — systems tinkerer, Rust & AI tooling, open source lover.
 
 $ ls ~/projects
-LexCode/        SuperMD/        click/          FuxiOpsMaster/
-OPPOWATCH2/
+LexCode/        click/          OPPOWATCH2/
 
 $ cat ~/projects/LexCode/README.md | head -3
 A Claude Code-like terminal coding agent in Rust.
@@ -25,9 +24,7 @@ Pluggable providers, prefix-cache optimization, three-tier sandbox.
 
 $ ./run --all
 [ok] LexCode        terminal coding agent, sub-agents + ratatui TUI
-[ok] SuperMD        Markdown docs: generate / convert / review
 [ok] click          couples' mini-program: records, capsules, AI reports
-[ok] Fuxi-OM        small Chinese LLM for server ops automation
 [ok] OPPOWATCH2     OPPO Watch toolset
 
 $ ping ruyi
@@ -41,4 +38,4 @@ Build tools. Break things. Understand why. Repeat.
   <samp>Thanks for stopping by. Have a great day.</samp>
 </div>
 
-[LexCode](https://github.com/Ruyi0623/LexCode) · [SuperMD](https://github.com/Ruyi0623/SuperMD) · [click](https://github.com/Ruyi0623/click) · [FuxiOpsMaster](https://github.com/Ruyi0623/FuxiOpsMaster) · [OPPOWATCH2](https://github.com/Ruyi0623/OPPOWATCH2)
+[LexCode](https://github.com/Ruyi0623/LexCode) · [click](https://github.com/Ruyi0623/click) · [OPPOWATCH2](https://github.com/Ruyi0623/OPPOWATCH2)
