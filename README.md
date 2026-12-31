@@ -40,3 +40,5 @@ Build tools. Break things. Understand why. Repeat.
 <div align="center">
   <samp>Thanks for stopping by. Have a great day.</samp>
 </div>
+
+[LexCode](https://github.com/Ruyi0623/LexCode) · [SuperMD](https://github.com/Ruyi0623/SuperMD) · [click](https://github.com/Ruyi0623/click) · [FuxiOpsMaster](https://github.com/Ruyi0623/FuxiOpsMaster) · [OPPOWATCH2](https://github.com/Ruyi0623/OPPOWATCH2)
